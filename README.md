@@ -1,4 +1,4 @@
-# Hi, I'm Timson
+# Hi, I'm Timson100x
 
 I build data and safety tools for Solana trading bots, mostly in Rust. Self-taught. My background is in automotive mechatronics: find the fault first, then fix it.
 
